@@ -1,0 +1,30 @@
+const INITIAL_LIBRARY={
+ anterior:[
+  {id:'a-bench',name:'Barbell Bench Press (Flat)',muscle:'chest',secondary:'Front deltoids · Triceps',sets:3,reps:'10',tip:'Set your feet firmly, retract your shoulder blades and lower the bar with control to a comfortable touch point on your chest. Use safety bars or a spotter.'},
+  {id:'a-incline',name:'Incline Dumbbell Press',muscle:'chest',secondary:'Upper chest emphasis · Front deltoids · Triceps',sets:3,reps:'10',tip:'Set the bench to a modest incline. Lower dumbbells smoothly with elbows slightly tucked.'},
+  {id:'a-dips',name:'Assisted Dips (Machine)',muscle:'chest',secondary:'Triceps · Front deltoids',sets:3,reps:'10',tip:'Kneel on the machine support pad, hold the handles and lower under control. Higher assistance weight makes the movement easier. Stop before shoulder discomfort.'},
+  {id:'a-fly',name:'Chest Fly (Smith Machine)',muscle:'chest',secondary:'Front deltoids',sets:3,reps:'10',tip:'Equipment check: a standard Smith machine has a fixed straight bar and cannot perform a normal chest fly. Use a pec-deck/chest-fly machine or cable station for this movement; confirm the equipment you mean.'},
+  {id:'a-press',name:'Seated Dumbbell Shoulder Press (70°)',muscle:'anteriorDelts',secondary:'Side deltoids · Triceps',sets:3,reps:'10',tip:'Set the backrest to approximately 70 degrees and press upward while keeping your lower back supported.'},
+  {id:'a-lateral',name:'Dumbbell Lateral Raises',muscle:'lateralDelts',secondary:'Supraspinatus assists',sets:3,reps:'10',tip:'With a soft elbow bend, raise dumbbells to about shoulder height without shrugging or swinging.'},
+  {id:'a-cable-lateral',name:'Cable Lateral Raises',muscle:'lateralDelts',secondary:'Supraspinatus assists',sets:3,reps:'10',tip:'Stand sideways to a low cable pulley, raise your arm smoothly and keep your torso still; repeat on both sides.'},
+  {id:'a-curl',name:'Alternating Bicep Curls',muscle:'biceps',secondary:'Brachialis',sets:3,reps:'10',tip:'Curl one dumbbell at a time without rocking your body. Fully control the lowering phase.'},
+  {id:'a-hammer',name:'Hammer Curl',muscle:'biceps',secondary:'Brachialis · Brachioradialis',sets:3,reps:'10',tip:'Keep palms facing inward throughout the curl and avoid swinging your upper arms.'},
+  {id:'a-squat',name:'Goblet Squat',muscle:'quadriceps',secondary:'Glutes · Core',sets:3,reps:'10',tip:'Hold a dumbbell close to your chest, keep heels planted and squat as deep as you can control.'},
+  {id:'a-lunge',name:'Lunges (Dumbbell)',muscle:'quadriceps',secondary:'Glutes · Hamstrings',sets:3,reps:'10',tip:'Hold dumbbells at your sides, step into a controlled lunge, and return to standing. Aim for 10 reps per leg.'},
+  {id:'a-extension',name:'Leg Extension (Smith Machine)',muscle:'quadriceps',secondary:'Rectus femoris · Vastus muscles',sets:3,reps:'10',tip:'Equipment check: standard Smith machines cannot perform conventional leg extensions. Use a seated leg-extension machine, or check if your gym has a special attachment.'},
+  {id:'a-decline-crunch',name:'Decline Bench Crunch',muscle:'abdominals',secondary:'Obliques assist',sets:3,reps:'10',tip:'Secure your feet, round your upper back by bringing your ribs toward your pelvis, and lower with control.'},
+  {id:'a-leg-raise',name:'Leg Raises (Machine)',muscle:'abdominals',secondary:'Hip flexors',sets:3,reps:'10',tip:'Use a captain’s-chair/vertical knee raise station or designated leg-raise machine. Raise legs with controlled pelvic movement and avoid swinging.'},
+ ],
+ posterior:[
+  {id:'p-lat',name:'Lat Pulldown',muscle:'lats',secondary:'Biceps · Teres major',sets:3,reps:'10',tip:'Pull the bar towards your upper chest by driving your elbows down. Avoid swinging or pulling behind your neck.'},
+  {id:'p-row',name:'Seated Cable Row',muscle:'midback',secondary:'Rhomboids · Trapezius · Biceps',sets:3,reps:'10',tip:'Sit tall, pull the handle towards your torso, and squeeze your shoulder blades gently together.'},
+  {id:'p-wide-row',name:'Wide Grip Row (Smith Machine)',muscle:'midback',secondary:'Rear deltoids · Rhomboids · Biceps',sets:3,reps:'10',tip:'Use a controlled, wide-grip bent-over row with the Smith bar, if that is the exercise you intend. Keep a stable hip hinge and avoid rounding your back. Do not confuse this with a seated row machine.'},
+  {id:'p-rear',name:'Reverse Pec Deck',muscle:'rearDelts',secondary:'Rhomboids · Middle trapezius',sets:3,reps:'10',tip:'With your chest supported, sweep your hands apart at shoulder height. Control the return rather than shrugging.'},
+  {id:'p-pushdown',name:'Rope Triceps Pushdown',muscle:'triceps',secondary:'All triceps heads',sets:3,reps:'10',tip:'Keep your elbows by your sides, extend your arms and separate the rope ends slightly at the bottom.'},
+  {id:'p-overhead',name:'Overhead Triceps Extension',muscle:'triceps',secondary:'Triceps long head',sets:3,reps:'10',tip:'Keep your upper arms relatively still. Extend the elbows without arching your lower back.'},
+  {id:'p-rdl',name:'Romanian Deadlift',muscle:'hamstrings',secondary:'Glutes · Spinal erectors',sets:3,reps:'10',tip:'Hinge at the hips with slightly bent knees, keep the bar close to your legs and stop when you cannot maintain a neutral spine.'},
+  {id:'p-hip',name:'Hip Thrust',muscle:'glutes',secondary:'Hamstrings (assist)',sets:3,reps:'10',tip:'Support your upper back on the bench and lift your hips until your torso and thighs align. Avoid arching your lower back.'},
+  {id:'p-lying-curl',name:'Lying Leg Curl (Smith Machine)',muscle:'hamstrings',secondary:'Knee-flexing hamstrings',sets:3,reps:'10',tip:'Equipment check: standard Smith machines do not perform conventional lying leg curls. Use a dedicated prone/lying leg-curl machine with ankle roller and padded bench, or confirm your gym attachment.'},
+  {id:'p-extension',name:'Back Extension',muscle:'lowerback',secondary:'Glutes · Hamstrings',sets:3,reps:'10',tip:'On a 45-degree back-extension bench, hinge at the hips and stop at a neutral, straight-body position. Avoid excessive arching.'},
+ ]
+};

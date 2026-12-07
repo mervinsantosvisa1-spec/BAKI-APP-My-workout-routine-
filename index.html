@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#080a0c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Baki App">
-<meta name="description" content="Baki App — anterior and posterior workouts, exercise photographs, target muscles, and confirmed workout tracking.">
+<meta name="description" content="Baki App — a three-workout rotation with six training days, exercise illustrations, target muscles, and confirmed workout tracking.">
 <link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./app.css">
 <title>Baki App — Workout Tracker</title>
 </head><body>
@@ -18,8 +18,8 @@
   </section>
 
   <section id="workout-view" class="view hidden">
-    <header class="subheader"><button class="back-arrow" type="button" data-view="home" aria-label="Back to seven days">←</button><div><h1 id="workout-day">Monday</h1><div id="workout-subtitle" class="subtle">Anterior (14 exercises)</div></div></header>
-    <div class="session-progress"><div class="track"><span id="workout-bar"></span></div><div class="session-progress-line"><span id="workout-counter">0 of 14 exercises completed</span><strong id="workout-percent" aria-live="polite">0%</strong></div></div>
+    <header class="subheader"><button class="back-arrow" type="button" data-view="home" aria-label="Back to seven days">←</button><div><h1 id="workout-day">Monday</h1><div id="workout-subtitle" class="subtle">Chest, Shoulders & Biceps (8 exercises)</div></div></header>
+    <div id="workout-progress" class="session-progress"><div class="track"><span id="workout-bar"></span></div><div class="session-progress-line"><span id="workout-counter">0 of 8 exercises completed</span><strong id="workout-percent" aria-live="polite">0%</strong></div></div>
     <div id="exercise-list" class="exercise-list"></div>
     <p class="exercise-source">Tap an exercise photo or name to see technique and its target muscles. Every checkbox asks for confirmation.</p>
   </section>
@@ -36,9 +36,9 @@
     </div>
   </section>
 
-  <section id="history-view" class="view hidden page-view"><header class="page-header"><h1>Workout history</h1><p>Your previous workout sessions</p></header><div class="history-cards" id="history-list"></div></section>
-  <section id="progress-view" class="view hidden page-view"><header class="page-header"><h1>Progress</h1><p>Your exercise completion overview</p></header><div class="period-picker" role="group" aria-label="Progress period"><button type="button" data-period="week" class="active">Week</button><button type="button" data-period="month">Month</button><button type="button" data-period="year">Year</button></div><div id="progress-content"></div></section>
-  <section id="settings-view" class="view hidden page-view"><header class="page-header"><h1>Settings</h1><p>Personalise your workout routine</p></header><div class="settings-card"><h2>Workout plan</h2><p>Changes apply to future sessions; completed history stays saved.</p><div class="plan-toggle"><button type="button" data-plan="anterior" class="active">Anterior</button><button type="button" data-plan="posterior">Posterior</button></div><div id="edit-exercises"></div><button id="add-exercise" type="button" class="outline-btn">+ Add exercise</button></div><div class="settings-card"><h2>Workout backup</h2><p>History is saved on this device, not in your GitHub repository.</p><button id="export-data" type="button" class="outline-btn">↓ Export backup</button><label class="outline-btn import-button">↑ Import backup<input id="import-data" type="file" accept=".json,application/json" hidden></label></div><div class="settings-card"><h2>Image credits</h2><p>Exercise images are locally bundled, photo-style illustrations adapted from the approved design. Anatomy maps are illustrative. All images are included for offline use.</p></div></section>
+  <section id="history-view" class="view hidden page-view"><header class="page-header"><h1>Workout history</h1><p>Your completed workout sessions</p></header><div class="history-cards" id="history-list"></div></section>
+  <section id="progress-view" class="view hidden page-view"><header class="page-header"><h1>Progress</h1><p>Your training progress</p></header><div class="period-picker" role="group" aria-label="Progress period"><button type="button" data-period="week" class="active">Week</button><button type="button" data-period="month">Month</button><button type="button" data-period="year">Year</button></div><div id="progress-content"></div></section>
+  <section id="settings-view" class="view hidden page-view"><header class="page-header"><h1>Settings</h1><p>Edit your three workout types</p></header><div class="settings-card"><h2>Workout plan</h2><p>Changes apply to future sessions; recorded history stays saved.</p><div class="plan-toggle plan-toggle-3"><button type="button" data-plan="day1" class="active">Day 1</button><button type="button" data-plan="day2">Day 2</button><button type="button" data-plan="day3">Day 3</button></div><div id="edit-exercises"></div><button id="add-exercise" type="button" class="outline-btn">+ Add exercise</button></div><div class="settings-card"><h2>Workout backup</h2><p>History is saved on this device, not in your GitHub repository.</p><button id="export-data" type="button" class="outline-btn">↓ Export backup</button><label class="outline-btn import-button">↑ Import backup<input id="import-data" type="file" accept=".json,application/json" hidden></label></div><div class="settings-card"><h2>Image credits</h2><p>Workout pictures are photo-style illustrations from the previous Baki App. Anatomy maps are static illustrations. All assets are included for offline use. The calf-raise image is a new instructional illustration.</p></div></section>
 
   <nav class="bottom-nav" aria-label="Main navigation">
     <button class="nav-btn active" data-view="home" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9v6m3-9v12m2-8h10m0-4v12m3-9v6m-14-3h12"/></svg><span>Workout</span></button>

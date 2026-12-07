@@ -1,7 +1,7 @@
 {
   "name": "Baki App",
   "short_name": "Baki App",
-  "description": "Baki App workout tracker with 7-day splits, exercise images, anatomy diagrams and confirmed completions",
+  "description": "Baki App: six training days, Thursday sleep and recovery, exercise images, muscle anatomy and progress tracking.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

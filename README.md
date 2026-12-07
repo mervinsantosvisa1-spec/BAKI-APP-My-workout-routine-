@@ -1,42 +1,53 @@
-# Baki App — Finished Edition (v11)
+# Baki App — 3-Workout Rotation (v14)
 
-An installable, phone-friendly workout tracker matching the dark, black-and-red three-screen design you chose. **This is working app code, not a screenshot.** It runs with no accounts, login, API keys, external images or subscriptions.
+**Your existing Baki App, with the revised schedule and the same exercise lists.** The seven-day home screen shows exercise counts and progress bars; tap any day to open its workout. All images, anatomy artwork, icons and offline support are bundled.
+
+## New weekly schedule
+
+| Day | Workout | Exercises | Sets × reps |
+| --- | --- | ---: | --- |
+| **Monday** | **Day 1 — Chest, Shoulders & Biceps** | **8** | 3 × 10 each |
+| **Tuesday** | **Day 2 — Back & Triceps** | **6** | 3 × 10 each |
+| **Wednesday** | **Day 3 — Legs & Abs** | **6** | 3 × 10 each |
+| **Thursday** | **Recovery 🛌** | **0** | Sleep and recharge |
+| **Friday** | **Day 1 — Chest, Shoulders & Biceps** | **8** | 3 × 10 each |
+| **Saturday** | **Day 2 — Back & Triceps** | **6** | 3 × 10 each |
+| **Sunday** | **Day 3 — Legs & Abs** | **6** | 3 × 10 each |
+
+**Weekly total:** six workout sessions, 40 exercise checkboxes, 120 prescribed sets. Thursday is your sole recovery day. These are defaults; training volume can be adjusted under Settings and should be adapted to recovery.
+
+## Exercise lists (unchanged)
+
+**Day 1 (8):** Flat Barbell Bench Press; Incline Dumbbell Press; Assisted Dips (Machine); Chest Fly (Machine); Seated Dumbbell Shoulder Press (70°); Dumbbell Lateral Raises; Alternating Biceps Curls; Hammer Curls.
+
+**Day 2 (6):** Lat Pulldown; Seated Cable Row; Wide-Grip Row (Smith Machine); Reverse Pec Deck; Rope Triceps Pushdown; Overhead Triceps Extension.
+
+**Day 3 (6):** Goblet Squat; Romanian Deadlift; Lying Leg Curl (Machine); Standing Calf Raises; Decline Bench Crunch; Leg Raises (Machine).
+
+## Updating your existing app on GitHub Pages
+
+1. Open your current Baki App and go to **Settings → Export backup** before uploading a new version. The workout history is saved in your browser's local storage, not on GitHub.
+2. Extract the ZIP file. Open your GitHub repository `BAKI-APP-My-workout-routine-` and select **Add file → Upload files**.
+3. Upload the **contents** of this ZIP into the repository's **root**. Include the entire **`assets/`** folder to avoid missing pictures. Upload `index.html`, `app.js`, `app-data.js`, `app.css`, `sw.js`, `manifest.webmanifest` and all icons. Commit changes to `main`.
+4. GitHub Pages should continue publishing from **main / (root)**. Visit `https://mervinsantosvisa1-spec.github.io/BAKI-APP-My-workout-routine-/`.
+5. Reload in Safari or reopen the home-screen app. The service-worker cache has been versioned to v13 to update offline resources. **Do not clear website data** unless you have exported your history.
+
+## Preserving history when the schedule changes
+
+The app intentionally **reuses the v12 local-storage key**, preserving previous customised Day 1, Day 2 and Day 3 exercise lists and previously recorded sessions. When a recorded session belongs to a different workout than the new weekday assignment (for example, old Friday Day 3 versus new Friday Day 1), the old completed workout moves to **History → Previous schedule** rather than appearing under the wrong day's exercises. Other existing records remain available. No workout history is deleted by this migration.
+
+Your prior seven-day anterior/posterior records are still retained separately as **Previous plan**, when accessible in the same browser context. Safari and an installed home-screen app can have separate browser storage; use the backup import/export options when needed.
 
 ## Features
 
-- **Home:** Seven cards, Monday through Sunday, with muscle thumbnail, count and a red per-day completion bar.
-- **Workout:** Tap any day. Monday/Wednesday/Friday/Sunday have 14 anterior exercises; Tuesday/Thursday/Saturday have 10 posterior exercises. Every exercise is 3 sets × 10 reps by default, following your specified routines.
-- **Details:** Exercise photo-style picture, highlighted target-muscle anatomy artwork, main/secondary muscles and movement notes.
-- **Safety from accidental taps:** Marking **or unmarking** an exercise always requires a confirmation.
-- **History:** Saved by calendar date on the same device; progress bars reset for each new date/week, but history remains.
-- **Progress:** Week, month and year overviews; completion breakdown by muscle group.
-- **Settings:** Edit, add or remove exercises; export and import a JSON workout backup.
-- **Offline-ready:** Every exercise image, anatomy diagram, Baki-inspired icon, and app file ships in this ZIP and is pre-cached by the service worker. Images do not depend on external internet image hosting.
+- Minimal home screen: seven day cards, each with its workout title, count, completion percentage and red progress bar.
+- Photo-style exercise illustrations and static highlighted-muscle diagrams included under `assets/`.
+- Confirm before checking or unchecking an exercise, including from the detailed exercise view.
+- Weekly/monthly/yearly progress, saved workout history, editing, export/import backup, Baki-inspired home-screen icon, and offline assets.
+- No accounts, subscriptions or remote image requests required.
 
-**Images:** The exercise scenes are AI-generated photo-style illustrations adapted from the sample design, not authenticated photographs of exercise technique. Muscle diagrams are illustrative, not medical scans. Some pictures depict approximate rather than exact equipment. Check your gym's equipment labels or a trainer for correct form.
+**Exercise pictures** are generated photo-style illustrations rather than verified exercise photographs. Muscle artwork is illustrative. A standard Smith machine does not perform conventional chest flies or lying leg curls; the selected workouts use dedicated machines for those movements.
 
-**Machine naming:** A normal Smith machine does not perform a conventional chest fly, seated leg extension or lying leg curl. The exercise descriptions flag this and suggest the corresponding dedicated machines. No exercise or equipment name was silently substituted.
+## Version 14 addition — Thursday sleep icon
 
-**Training frequency:** Your chosen schedule is seven days a week; consider recovery and adjust intensity as needed.
-
-## Publish or update your existing GitHub Pages website
-
-1. On your computer, **extract the ZIP**. Do not upload the ZIP itself.
-2. Open your existing public GitHub repository **`Baki-app`**, branch `main`.
-3. Choose **Add file → Upload files**. Drag the **contents** of the extracted folder, including the full `assets/` folder, not the parent folder. The resulting repository root must contain `index.html`, `app.css`, `app-data.js`, `app.js`, `sw.js`, `manifest.webmanifest`, the three PNG icons and `assets/`.
-4. **Commit changes** to `main`. Files with the same name will be updated; do not remove your GitHub Pages configuration.
-5. In **Settings → Pages**, check `Deploy from a branch` → `main` → `/(root)`.
-6. Open `https://mervinsantosvisa1-spec.github.io/Baki-app/` in iPhone Safari. Use **Share → Add to Home Screen** to install.
-7. If an older version stays visible, open the website in Safari and refresh, then fully close and reopen the installed app. An already open iPhone home-screen app can keep the old version until reloaded.
-
-**Your checkmarks/history live in the device's browser storage, not in GitHub.** They are intended to survive publishing updates at the same exact URL. Before updating, use **Settings → Export backup** in your old app, and don't erase Safari's site data.
-
-## Contents
-
-- `index.html` — Home / day / exercise / progress / history / settings views
-- `app.css` — responsive black-and-red design
-- `app-data.js` — all 24 default anterior/posterior exercises
-- `app.js` — confirmation, dated history, progress, editing, backups
-- `assets/*.jpg` — offline workout pictures, anatomy and headers
-- `sw.js` — offline caching and updated-site handling
-- `manifest.webmanifest`, `icon-*.png` — iPhone/Android home-screen assets
+Thursday now displays a clear bed-and-sleeping-person symbol with red Zzz details on the seven-day dashboard. Tapping Thursday opens the recovery screen with a larger sleeping icon. The icon is an embedded SVG so it will not go missing after uploading to GitHub and works offline. All other workouts and history handling are unchanged.
